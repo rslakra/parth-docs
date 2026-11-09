@@ -13,7 +13,7 @@ This section walks through everything you do after installing, in order. It's th
 1. TOC
 {:toc}
 
-## The order
+## Steps
 
 | Step | Page | You will |
 |---|---|---|
