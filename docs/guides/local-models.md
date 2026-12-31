@@ -124,12 +124,15 @@ Open the Parth panel, click **⚙**, and open the **Providers** tab. Find **Olla
 
 {% include screenshot.html src="settings-providers.png" width="300" alt="Settings, Providers tab: Anthropic connected with an API key, other providers with Sign in and API key buttons, AWS Bedrock's details open" %}
 
-In the details, there is one value to check:
+In the details, there are one or two values to check:
 
 | Field | What to enter | When to change it |
 |---|---|---|
 | **Base URL** | Ollama: `http://localhost:11434/v1`. LM Studio: `http://localhost:1234/v1` | Only if your server runs on another host or port |
+| **Context length (tokens)** (Ollama only) | Empty for the default of 16,384, or a number such as `32768` | If answers are cut off or off-topic on a big project, and your computer has the memory. Click **Save**; it is kept in `~/.parth/providers.json` |
 | API key | Nothing. Local models need no key | Never |
+
+Parth's prompt (instructions, tools and your project tree) is several thousand tokens, and Ollama's own default window is only 2,048 to 4,096, so Parth asks Ollama for the context length above on every request. LM Studio fixes the context when a model is loaded, so for LM Studio set **Context Length** (16k or more) in its model load settings instead. LM Studio's edit screen in Parth has the same **Context length (tokens)** field: set it to what you load models with, and Parth uses it for the usage ring when LM Studio doesn't report the loaded context.
 
 Then click **Connect**. If Parth says it can't reach the server, start it (`ollama serve`, or switch the server on in LM Studio's **Developer** tab) and click **Connect** again.
 

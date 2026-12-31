@@ -85,6 +85,7 @@ Open the Command Palette and type **Parth**:
 | **Parth: Sign Out of a Provider** | Signs out of a provider |
 | **Parth: Restart Agent Core** | Restarts the agent process, if it's stuck |
 | **Parth: Show Logs** | Opens the Parth log in the Output panel |
+| **Parth: Open Configs File** | Opens `~/.parth/configs.json`, creating it empty if it isn't there. Put in it only the sizes, limits and retry numbers you want to change; after you save it, reload the window |
 
 **Add to Parth Chat** is in the right-click menu of the Explorer and of editor tabs. **Add Selection to Parth Chat** is in the editor's right-click menu, and is bound to <kbd>Cmd</kbd>+<kbd>Alt</kbd>+<kbd>L</kbd> (<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>L</kbd> on Windows and Linux). Change the shortcut in **Keyboard Shortcuts** (search for *Parth*).
 

@@ -36,7 +36,9 @@ Attaching is optional, but it helps: Parth starts with exactly the files you poi
 ## What can be attached
 
 - **Files and folders from anywhere on your computer**, not only the project: another repository, a log in Downloads, notes. They're sent with that message, **read-only**: the agent can use what's in them, but its tools still can't open or change anything outside the project.
-- **Never sent:** secret files (`.env`, keys, `.git`), wherever they are, and binary files.
+- **Word, Excel, PowerPoint and PDF files** (`.docx`, `.xlsx`, `.pptx`, `.pdf`) are sent as text: paragraphs, headings and tables; every sheet's cells; every slide's text and speaker notes; every PDF page's text. Images, charts, shapes, comments and formatting aren't included, and the message says so. The agent can read them with its own file tools too. A PDF of scanned pages is pictures, so there is no text to send, and a PDF with a password can't be read. Columns in a PDF come out in the order the file draws them. The older `.doc`, `.xls` and `.ppt` aren't read yet.
+- **Never sent:** secret files (`.env`, keys, `.git`), wherever they are, and other binary files.
+- **Copies of files dropped from Finder or Explorer** are kept in your temporary folder for a week, then deleted.
 - A **folder from outside the project** is sent as a list of its files. Attach the ones you need.
 - **Screenshots and images** (PNG, JPEG, GIF, WebP, up to 5 MB each, 10 per message) are sent as images to models that accept them: the ones tagged **vision** in **⚙ → Models** (Claude, GPT-4o and later, Gemini, Claude on Bedrock). Drop one from Finder or Explorer, a screenshot preview, or the project. For a model without vision, the image is named in the message but not sent, and the model tells you it can't see it. GitHub Copilot models in VS Code are text only for now.
 - Something that isn't a file on disk, such as an unsaved *Untitled* editor, can't be attached. Save it first.
